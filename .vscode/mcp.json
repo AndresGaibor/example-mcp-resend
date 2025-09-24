@@ -1,0 +1,9 @@
+{
+	"servers": {
+		"example-mcp-resend": {
+			"command": "node",
+			"args": [ "/Users/andresgaibor/code/javascript/example-mcp-resend/build/index.js" ]
+		}
+	},
+	"inputs": []
+}
